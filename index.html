@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>2026 Fantasy Football Draft Rankings — Top 200</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>2026 Fantasy Football Draft Rankings</h1>
+    <p>Top 200 overall players — Yahoo consensus rank (Boone, Smyth, Harmon, Pianowski, Winks, Norris)</p>
+  </header>
+
+  <main>
+    <div class="controls">
+      <input type="search" id="search" class="search-box" placeholder="Search player or team..." />
+      <div class="filters" id="filters">
+        <button data-pos="ALL" class="active">All</button>
+        <button data-pos="QB">QB</button>
+        <button data-pos="RB">RB</button>
+        <button data-pos="WR">WR</button>
+        <button data-pos="TE">TE</button>
+        <button data-pos="K">K</button>
+        <button data-pos="DST">DST</button>
+      </div>
+    </div>
+
+    <p class="result-count" id="result-count"></p>
+    <div class="grid" id="grid"></div>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/rankings.js"></script>
+</body>
+</html>
